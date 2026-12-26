@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T06:25:28+00:00",
+ "checked_at": "2026-12-26T13:26:32+00:00",
  "groups": [
   {
    "items": [],
@@ -11,7 +11,7 @@
     "end": "2027-04-30"
    },
    "source": "https://iclr.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-26T06:25:28+00:00",
+   "checked_at": "2026-12-26T13:26:32+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -50,7 +50,7 @@
     "end": "2027-08-06"
    },
    "source": "https://icml.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-26T06:25:28+00:00",
+   "checked_at": "2026-12-26T13:26:32+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -2957,7 +2957,7 @@
     "end": "2027-02-23"
    },
    "source": "https://aaai.org/conference/aaai/aaai-27/workshop-program/",
-   "checked_at": "2026-12-26T06:25:28+00:00",
+   "checked_at": "2026-12-26T13:26:32+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -2973,7 +2973,7 @@
     "end": "2027-06-24"
    },
    "source": "https://cvpr.thecvf.com/Conferences/2027/Workshops",
-   "checked_at": "2026-12-26T06:25:28+00:00",
+   "checked_at": "2026-12-26T13:26:32+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -2996,7 +2996,7 @@
     "end": "2027-10-07"
    },
    "source": "https://iccv.thecvf.com/Conferences/2027/Workshops",
-   "checked_at": "2026-12-26T06:25:28+00:00",
+   "checked_at": "2026-12-26T13:26:32+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -3270,7 +3270,7 @@
     "end": "2027-08-22"
    },
    "source": "https://2027.aclweb.org/program/workshops/",
-   "checked_at": "2026-12-26T06:25:28+00:00",
+   "checked_at": "2026-12-26T13:26:32+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -3290,7 +3290,7 @@
    "year": 2027,
    "parser": "eacl",
    "source": "https://2027.eacl.org/program/workshops/",
-   "checked_at": "2026-12-26T06:25:28+00:00",
+   "checked_at": "2026-12-26T13:26:32+00:00",
    "items": [
     {
      "id": "13807005e01c281b",
@@ -7542,7 +7542,7 @@
    "year": 2026,
    "parser": "iclr",
    "source": "https://blog.iclr.cc/2026/01/13/iclr2026-workshops/",
-   "checked_at": "2026-12-26T06:25:28+00:00",
+   "checked_at": "2026-12-26T13:26:32+00:00",
    "items": [
     {
      "id": "4df40684990fe1f8",
@@ -11059,7 +11059,7 @@
    "year": 2026,
    "parser": "cvpr",
    "source": "https://cvpr.thecvf.com/Conferences/2026/Workshops",
-   "checked_at": "2026-12-26T06:25:28+00:00",
+   "checked_at": "2026-12-26T13:26:32+00:00",
    "items": [
     {
      "id": "8e01675adcf951a8",
@@ -12045,22 +12045,9 @@
        "end": "2026-06-03"
       }
      ],
-     "site_status": "partial",
+     "site_status": "retained",
      "site_checked": "2026-12-26",
-     "submission": {
-      "template": "https://github.com/cvpr-org/author-kit/archive/refs/tags/CVPR2026-v1(latex).zip",
-      "review": "double",
-      "links": [
-       {
-        "system": "OpenReview",
-        "kind": "submit",
-        "url": "https://openreview.net/group?id=thecvf.com/CVPR/2026/Workshop/GenSign_Non-Proceedings_Track",
-        "dated": true
-       }
-      ],
-      "source": "https://genai4sl.github.io/"
-     },
-     "missing": "conflict"
+     "missing": "unreadable"
     },
     {
      "id": "baca88b5cdc114a8",
@@ -13406,7 +13393,7 @@
        "original": "2026-05-26 · 시각 미공개"
       }
      ],
-     "site_status": "published",
+     "site_status": "retained",
      "site_checked": "2026-12-26",
      "submission": {
       "items": [
@@ -13419,7 +13406,8 @@
        }
       ],
       "source": "https://www.iit.it/en/web/hrii/cvpr2026-workshop"
-     }
+     },
+     "site_message": "<urlopen error timed out>"
     },
     {
      "id": "dacb93b3654dc02b",
@@ -14622,20 +14610,20 @@
        "original": "2026-03-20 23:59 AoE"
       },
       {
-       "stage": "notification",
-       "label": "Rolling Submissions and Notifications (Accept as Poster or Reject) Until",
-       "source": "https://xai4cv-workshop.github.io/xai4cv2026/",
-       "evidence": "Rolling Submissions and Notifications (Accept as Poster or Reject): Until April 7, 2026 (Anywhere on Earth)",
-       "on": "2026-04-07",
-       "original": "2026-04-07 · 시각 미공개"
-      },
-      {
        "stage": "camera",
        "label": "Camera Ready Deadline",
        "source": "https://xai4cv-workshop.github.io/xai4cv2026/",
        "evidence": "Camera Ready Deadline: April 7, 2026 (Anywhere on Earth)",
        "at": "2026-04-07T23:59:00-12:00",
        "original": "2026-04-07 23:59 AoE"
+      },
+      {
+       "stage": "notification",
+       "label": "Rolling Submissions and Notifications (Accept as Poster or Reject) Until",
+       "source": "https://xai4cv-workshop.github.io/xai4cv2026/",
+       "evidence": "Rolling Submissions and Notifications (Accept as Poster or Reject): Until April 7, 2026 (Anywhere on Earth)",
+       "on": "2026-04-07",
+       "original": "2026-04-07 · 시각 미공개"
       }
      ],
      "site_status": "published",
@@ -19236,7 +19224,7 @@
    "year": 2026,
    "parser": "acl",
    "source": "https://2026.aclweb.org/program/workshops/",
-   "checked_at": "2026-12-26T06:25:28+00:00",
+   "checked_at": "2026-12-26T13:26:32+00:00",
    "items": [
     {
      "id": "ad30712c4ae683c7",
@@ -20915,9 +20903,8 @@
        "original": "2026-09-10 · 시각 미공개"
       }
      ],
-     "site_status": "retained",
-     "site_checked": "2026-12-26",
-     "site_message": "<urlopen error [Errno 104] Connection reset by peer>"
+     "site_status": "published",
+     "site_checked": "2026-12-26"
     },
     {
      "id": "69057368752b6724",
@@ -20942,20 +20929,20 @@
        "original": "2026-09-06 · 시각 미공개"
       },
       {
-       "stage": "notification",
-       "label": "Notification",
-       "source": "https://winlp-workshop.github.io/events/winlp-2026/call-for-papers/",
-       "evidence": "Notification: September 27, 2026",
-       "on": "2026-09-27",
-       "original": "2026-09-27 · 시각 미공개"
-      },
-      {
        "stage": "camera",
        "label": "Camera-ready deadline",
        "source": "https://winlp-workshop.github.io/events/winlp-2026/call-for-papers/",
        "evidence": "Camera-ready deadline | September 27, 2026",
        "at": "2026-09-27T23:59:00-12:00",
        "original": "2026-09-27 23:59 AoE"
+      },
+      {
+       "stage": "notification",
+       "label": "Notification",
+       "source": "https://winlp-workshop.github.io/events/winlp-2026/call-for-papers/",
+       "evidence": "Notification: September 27, 2026",
+       "on": "2026-09-27",
+       "original": "2026-09-27 · 시각 미공개"
       }
      ],
      "site_status": "published",
@@ -21904,7 +21891,7 @@
    "parser": "eacl",
    "meeting": {},
    "source": "https://2026.emnlp.org/program/workshops/",
-   "checked_at": "2026-12-26T06:25:28+00:00",
+   "checked_at": "2026-12-26T13:26:32+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
