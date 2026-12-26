@@ -202,7 +202,7 @@
         }
       },
       "source": "https://nips.cc/Conferences/2026/Dates",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 9
     }
   },
@@ -301,7 +301,7 @@
         }
       },
       "source": "https://neurips.cc/Conferences/FutureMeetings",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 0
     }
   },
@@ -469,7 +469,7 @@
         }
       },
       "source": "https://icml.cc/Conferences/2027/CallForPapers",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 6
     },
     "submission": {
@@ -698,7 +698,7 @@
         }
       },
       "source": "https://iclr.cc/Conferences/2027/Dates",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 9
     }
   },
@@ -878,7 +878,7 @@
         }
       },
       "source": "https://aistats.org/aistats2027/dates.html",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 6
     }
   },
@@ -977,7 +977,7 @@
         }
       },
       "source": "https://www.auai.org/",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 0
     }
   },
@@ -1169,7 +1169,7 @@
         }
       },
       "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 8
     }
   },
@@ -1184,10 +1184,11 @@
       {
         "type": "submission",
         "label": "본논문 마감",
-        "at": null,
-        "original": "",
+        "at": "2027-03-11T23:59:00-12:00",
+        "original": "2027-03-11 23:59 AoE",
         "note": "2027 CFP 확인 대기",
-        "stage": "paper"
+        "stage": "paper",
+        "source": "https://iccv.thecvf.com/Conferences/2027/CallForPapers"
       },
       {
         "type": "conference",
@@ -1207,6 +1208,62 @@
         "note": "공식 Dates 페이지 기준 · 본회의 10월 5–7일",
         "source": "https://iccv.thecvf.com/Conferences/2027/Dates",
         "checked": "2026-12-03"
+      },
+      "paper": {
+        "at": "2027-03-11T23:59:00-12:00",
+        "original": "2027-03-11 23:59 AoE",
+        "source": "https://iccv.thecvf.com/Conferences/2027/CallForPapers",
+        "checked": "2026-12-26",
+        "evidence": "Submission Deadline* | Mar 11, 2027 AOE",
+        "auto": true
+      },
+      "supplement": {
+        "at": "2027-03-18T23:59:00-12:00",
+        "original": "2027-03-18 23:59 AoE",
+        "source": "https://iccv.thecvf.com/Conferences/2027/CallForPapers",
+        "checked": "2026-12-26",
+        "evidence": "Supplementary Materials Deadline | Mar 18, 2027 AOE",
+        "auto": true
+      },
+      "reviews": {
+        "on": "2027-05-05",
+        "original": "2027-05-05 · 시각 미공개",
+        "source": "https://iccv.thecvf.com/Conferences/2027/CallForPapers",
+        "checked": "2026-12-26",
+        "evidence": "Reviews Released | May 5, 2027 AOE",
+        "auto": true
+      },
+      "rebuttal_start": {
+        "on": "2027-05-05",
+        "original": "2027-05-05 · 시각 미공개",
+        "source": "https://iccv.thecvf.com/Conferences/2027/CallForPapers",
+        "checked": "2026-12-26",
+        "evidence": "Rebuttal Period | May 5-12, 2027 AOE",
+        "auto": true
+      },
+      "rebuttal_end": {
+        "at": "2027-05-12T23:59:00-12:00",
+        "original": "2027-05-12 23:59 AoE",
+        "source": "https://iccv.thecvf.com/Conferences/2027/CallForPapers",
+        "checked": "2026-12-26",
+        "evidence": "Rebuttal Period | May 5-12, 2027 AOE",
+        "auto": true
+      },
+      "notification": {
+        "on": "2027-06-09",
+        "original": "2027-06-09 · 시각 미공개",
+        "source": "https://iccv.thecvf.com/Conferences/2027/CallForPapers",
+        "checked": "2026-12-26",
+        "evidence": "Final Decisions | Jun 9, 2027 AOE",
+        "auto": true
+      },
+      "camera": {
+        "at": "2027-07-09T23:59:00-12:00",
+        "original": "2027-07-09 23:59 AoE",
+        "source": "https://iccv.thecvf.com/Conferences/2027/CallForPapers",
+        "checked": "2026-12-26",
+        "evidence": "Camera-Ready Deadline | Jul 9, 2027 AOE",
+        "auto": true
       }
     },
     "kind": "conference",
@@ -1217,18 +1274,18 @@
       "abstract": "unverified",
       "short_abstract": "unverified",
       "late_abstract": "unverified",
-      "paper": "unverified",
+      "paper": "dated",
       "paper_update": "unverified",
-      "supplement": "unverified",
+      "supplement": "dated",
       "desk": "unverified",
       "reviewer_registration": "unverified",
       "reviewer_profile": "unverified",
       "checklist": "unverified",
       "peer": "unverified",
       "peer_end": "unverified",
-      "reviews": "unverified",
-      "rebuttal_start": "unverified",
-      "rebuttal_end": "unverified",
+      "reviews": "dated",
+      "rebuttal_start": "dated",
+      "rebuttal_end": "dated",
       "discussion_start": "unverified",
       "discussion_end": "unverified",
       "meta_start": "unverified",
@@ -1238,9 +1295,9 @@
       "reviewer_discussion_end": "unverified",
       "commitment": "unverified",
       "notification_early": "unverified",
-      "notification": "unverified",
+      "notification": "dated",
       "camera_early": "unverified",
-      "camera": "unverified",
+      "camera": "dated",
       "withdrawal": "unverified",
       "copyright": "unverified",
       "early_registration": "unverified",
@@ -1253,32 +1310,64 @@
       "proceedings": "unverified"
     },
     "schedule": {
-      "state": "schedule_pending",
+      "state": "dates_published",
       "stages": {
-        "paper": {
-          "state": "not_announced",
-          "audience": "author",
-          "source": "https://iccv.thecvf.com/Conferences/2027/Dates"
-        },
-        "notification": {
-          "state": "not_announced",
-          "audience": "author",
-          "source": "https://iccv.thecvf.com/Conferences/2027/Dates"
-        },
-        "camera": {
-          "state": "not_announced",
-          "audience": "author",
-          "source": "https://iccv.thecvf.com/Conferences/2027/Dates"
-        },
         "conference": {
           "state": "published",
           "audience": "author",
           "source": "https://iccv.thecvf.com/Conferences/2027/Dates"
+        },
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://iccv.thecvf.com/Conferences/2027/CallForPapers"
+        },
+        "supplement": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://iccv.thecvf.com/Conferences/2027/CallForPapers"
+        },
+        "reviews": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://iccv.thecvf.com/Conferences/2027/CallForPapers"
+        },
+        "rebuttal_start": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://iccv.thecvf.com/Conferences/2027/CallForPapers"
+        },
+        "rebuttal_end": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://iccv.thecvf.com/Conferences/2027/CallForPapers"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://iccv.thecvf.com/Conferences/2027/CallForPapers"
+        },
+        "camera": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://iccv.thecvf.com/Conferences/2027/CallForPapers"
         }
       },
       "source": "https://iccv.thecvf.com/Conferences/2027/Dates",
-      "checked_at": "2026-12-26T13:17:28+00:00",
-      "dates_published": 1
+      "checked_at": "2026-12-26T21:57:22+00:00",
+      "dates_published": 8
+    },
+    "submission": {
+      "links": [
+        {
+          "system": "OpenReview",
+          "kind": "submit",
+          "url": "https://openreview.net/group?id=thecvf.com/ICCV/2027/Conference",
+          "dated": true
+        }
+      ],
+      "source": "https://iccv.thecvf.com/Conferences/2027/CallForPapers",
+      "guide": "https://iccv.thecvf.com/Conferences/2027/CallForPapers"
     }
   },
   {
@@ -1434,7 +1523,7 @@
         }
       },
       "source": "https://eccv.ecva.net/Conferences/2026/Dates",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 6
     }
   },
@@ -1722,7 +1811,7 @@
         }
       },
       "source": "https://2027.aclweb.org/",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 15
     },
     "submission": {
@@ -1854,7 +1943,7 @@
         }
       },
       "source": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 0
     }
   },
@@ -2170,7 +2259,7 @@
         }
       },
       "source": "https://2027.naacl.org/",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 16
     }
   },
@@ -2488,7 +2577,7 @@
         }
       },
       "source": "https://2027.eacl.org/",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 16
     }
   },
@@ -2587,7 +2676,7 @@
         }
       },
       "source": "https://colm.cc/",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 0
     }
   },
@@ -2794,7 +2883,7 @@
         }
       },
       "source": "https://aaai.org/conference/aaai/aaai-27/",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 9
     }
   },
@@ -2964,7 +3053,7 @@
         }
       },
       "source": "https://2027.ijcai.org/",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 6
     },
     "submission": {
@@ -3110,7 +3199,7 @@
         }
       },
       "source": "https://www.sfn.org/meetings/neuroscience-2027/general-information/dates-and-deadlines",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 4
     }
   },
@@ -3226,7 +3315,7 @@
         }
       },
       "source": "https://www.cosyne.org/cosyne-home",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 3
     }
   },
@@ -3281,8 +3370,7 @@
         "source": "https://humanbrainmapping.org/ohbm-2027/",
         "checked": "2026-12-26",
         "evidence": "February 2027: Accept/reject notifications for poster abstracts and meeting content sent to community members",
-        "auto": true,
-        "needs_review": true
+        "auto": true
       }
     },
     "kind": "conference",
@@ -3314,7 +3402,7 @@
       "reviewer_discussion_end": "unverified",
       "commitment": "unverified",
       "notification_early": "unverified",
-      "notification": "needs-review",
+      "notification": "unverified",
       "camera_early": "unverified",
       "camera": "unverified",
       "withdrawal": "unverified",
@@ -3351,7 +3439,7 @@
         }
       },
       "source": "https://humanbrainmapping.org/ohbm-2027/",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 3
     }
   },
@@ -3459,7 +3547,7 @@
         }
       },
       "source": "https://www.cnsorg.org/future-meetings",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 1
     }
   },
@@ -3636,7 +3724,7 @@
         }
       },
       "source": "https://www.ccneuro.org/",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 6
     },
     "submission": {
@@ -3851,7 +3939,7 @@
         }
       },
       "source": "https://icml.cc/Conferences/2026/Dates",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 8
     }
   },
@@ -4030,7 +4118,7 @@
         }
       },
       "source": "https://interspeech2027.org/calls/call_for_papers/",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 7
     },
     "submission": {
@@ -4201,7 +4289,7 @@
         }
       },
       "source": "https://2027.ieeeicassp.org/important-dates/",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 5
     }
   },
@@ -4339,7 +4427,7 @@
         }
       },
       "source": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 4
     }
   },
@@ -4453,7 +4541,7 @@
         }
       },
       "source": "https://2027.ieee-iros.org/",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 1
     }
   },
@@ -4556,7 +4644,7 @@
         }
       },
       "source": "https://www.corl.org/",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 0
     }
   },
@@ -4789,7 +4877,7 @@
         }
       },
       "source": "https://miccai.org/2026/11/24/miccai-2027-auckland-new-zealand/",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 10
     },
     "submission": {
@@ -4941,7 +5029,7 @@
         }
       },
       "source": "https://embc.embs.org/2027/important-dates/",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 4
     },
     "submission": {
@@ -5111,7 +5199,7 @@
         }
       },
       "source": "https://biomedicalimaging.org/2027/",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 5
     },
     "submission": {
@@ -5239,7 +5327,7 @@
         }
       },
       "source": "https://www.climatechange.ai/events/neurips2026",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 4
     }
   },
@@ -5356,7 +5444,7 @@
         }
       },
       "source": "https://opt-ml.org/index.html",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 4
     }
   },
@@ -5472,7 +5560,7 @@
         }
       },
       "source": "https://www.robot-learning.ml/2026/submissions/",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 4
     }
   },
@@ -5592,7 +5680,7 @@
         }
       },
       "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 4
     }
   },
@@ -5688,7 +5776,7 @@
         }
       },
       "source": "https://sites.google.com/view/ai4mat/submissions",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 3
     }
   },
@@ -5787,7 +5875,7 @@
         }
       },
       "source": "https://embc.embs.org/2028/important-dates/",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 1
     }
   },
@@ -5932,7 +6020,7 @@
         }
       },
       "source": "https://bhi.embs.org/2026/",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 5
     }
   },
@@ -6104,7 +6192,7 @@
         }
       },
       "source": "https://bcisociety.org/bci-meeting/",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 7
     },
     "submission": {
@@ -6265,7 +6353,7 @@
         }
       },
       "source": "https://brain.korea.ac.kr/bci2027/importantdate.php",
-      "checked_at": "2026-12-26T13:17:28+00:00",
+      "checked_at": "2026-12-26T21:57:22+00:00",
       "dates_published": 5
     }
   }

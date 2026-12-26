@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T13:26:32+00:00",
+ "checked_at": "2026-12-26T22:02:30+00:00",
  "groups": [
   {
    "items": [],
@@ -11,7 +11,7 @@
     "end": "2027-04-30"
    },
    "source": "https://iclr.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-26T13:26:32+00:00",
+   "checked_at": "2026-12-26T22:02:30+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -50,7 +50,7 @@
     "end": "2027-08-06"
    },
    "source": "https://icml.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-26T13:26:32+00:00",
+   "checked_at": "2026-12-26T22:02:30+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -2957,7 +2957,7 @@
     "end": "2027-02-23"
    },
    "source": "https://aaai.org/conference/aaai/aaai-27/workshop-program/",
-   "checked_at": "2026-12-26T13:26:32+00:00",
+   "checked_at": "2026-12-26T22:02:30+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -2973,7 +2973,7 @@
     "end": "2027-06-24"
    },
    "source": "https://cvpr.thecvf.com/Conferences/2027/Workshops",
-   "checked_at": "2026-12-26T13:26:32+00:00",
+   "checked_at": "2026-12-26T22:02:30+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -2996,7 +2996,7 @@
     "end": "2027-10-07"
    },
    "source": "https://iccv.thecvf.com/Conferences/2027/Workshops",
-   "checked_at": "2026-12-26T13:26:32+00:00",
+   "checked_at": "2026-12-26T22:02:30+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -3270,7 +3270,7 @@
     "end": "2027-08-22"
    },
    "source": "https://2027.aclweb.org/program/workshops/",
-   "checked_at": "2026-12-26T13:26:32+00:00",
+   "checked_at": "2026-12-26T22:02:30+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -3290,7 +3290,7 @@
    "year": 2027,
    "parser": "eacl",
    "source": "https://2027.eacl.org/program/workshops/",
-   "checked_at": "2026-12-26T13:26:32+00:00",
+   "checked_at": "2026-12-26T22:02:30+00:00",
    "items": [
     {
      "id": "13807005e01c281b",
@@ -7542,7 +7542,7 @@
    "year": 2026,
    "parser": "iclr",
    "source": "https://blog.iclr.cc/2026/01/13/iclr2026-workshops/",
-   "checked_at": "2026-12-26T13:26:32+00:00",
+   "checked_at": "2026-12-26T22:02:30+00:00",
    "items": [
     {
      "id": "4df40684990fe1f8",
@@ -11059,7 +11059,7 @@
    "year": 2026,
    "parser": "cvpr",
    "source": "https://cvpr.thecvf.com/Conferences/2026/Workshops",
-   "checked_at": "2026-12-26T13:26:32+00:00",
+   "checked_at": "2026-12-26T22:02:30+00:00",
    "items": [
     {
      "id": "8e01675adcf951a8",
@@ -13393,7 +13393,7 @@
        "original": "2026-05-26 · 시각 미공개"
       }
      ],
-     "site_status": "retained",
+     "site_status": "published",
      "site_checked": "2026-12-26",
      "submission": {
       "items": [
@@ -13406,8 +13406,7 @@
        }
       ],
       "source": "https://www.iit.it/en/web/hrii/cvpr2026-workshop"
-     },
-     "site_message": "<urlopen error timed out>"
+     }
     },
     {
      "id": "dacb93b3654dc02b",
@@ -14483,26 +14482,8 @@
        "original": "2026-04-10 · 시각 미공개"
       }
      ],
-     "site_status": "published",
-     "site_checked": "2026-12-26",
-     "submission": {
-      "items": [
-       {
-        "type": "paper",
-        "max": 8,
-        "evidence": "Papers are limited to eight pages, including figures and tables, in the CVPR style"
-       }
-      ],
-      "source": "https://pbvs-workshop.github.io/submission.html",
-      "links": [
-       {
-        "system": "Microsoft CMT",
-        "kind": "submit",
-        "url": "https://cmt3.research.microsoft.com/PBVS2026",
-        "dated": true
-       }
-      ]
-     }
+     "site_status": "retained",
+     "site_checked": "2026-12-26"
     },
     {
      "id": "67983fff3cdf012a",
@@ -19224,7 +19205,7 @@
    "year": 2026,
    "parser": "acl",
    "source": "https://2026.aclweb.org/program/workshops/",
-   "checked_at": "2026-12-26T13:26:32+00:00",
+   "checked_at": "2026-12-26T22:02:30+00:00",
    "items": [
     {
      "id": "ad30712c4ae683c7",
@@ -21891,7 +21872,7 @@
    "parser": "eacl",
    "meeting": {},
    "source": "https://2026.emnlp.org/program/workshops/",
-   "checked_at": "2026-12-26T13:26:32+00:00",
+   "checked_at": "2026-12-26T22:02:30+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
